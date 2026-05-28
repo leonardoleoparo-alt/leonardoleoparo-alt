@@ -22,4 +22,4 @@ This is a fresh profile where i'll be uploading some small projects, experiments
 
 ---
 
-[![Leonardo's GitHub stats](https://github-readme-stats.vercel.app/api?username=leonardoleoparo-alt&show_icons=true&theme=gruvbox)](https://github-readme-stats-sigma-five.vercel.app/api?username=leonardoleoparo-alt&show_icons=true&theme=gruvbox)
+![Leonardo's GitHub stats](https://github-readme-stats-sigma-five.vercel.app/api?username=leonardoleoparo-alt&show_icons=true&theme=gruvbox)
