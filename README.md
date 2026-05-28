@@ -22,4 +22,4 @@ This is a fresh profile where i'll be uploading some small projects, experiments
 
 ---
 
-![leonardo's GitHub stats](https://github-readme-stats.vercel.app/api?username=leonardoleoparo-alt&show_icons=true&theme=gruvbox)
+![Anurag's GitHub stats](https://github-readme-stats.vercel.app/api?username=leonardoleoparo-alt&show_icons=true&theme=gruvbox)
